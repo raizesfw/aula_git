@@ -22,7 +22,7 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+#include <stdio.h>
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -102,6 +102,12 @@ int main(void)
     HAL_Delay(200);
     HAL_GPIO_WritePin(GPIOA, GPIO_PIN_10, GPIO_PIN_RESET);
     HAL_Delay(800);
+
+    HAL_Delay(200);
+    HAL_Delay(300);
+
+    printf("Teste\n");
+
   }
   /* USER CODE END 3 */
 }
