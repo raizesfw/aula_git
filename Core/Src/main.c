@@ -54,7 +54,7 @@ void SystemClock_Config(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
-
+extern uint8_t systick;
 /* USER CODE END 0 */
 
 /**
@@ -108,6 +108,10 @@ int main(void)
 
     printf("Teste\n");
 
+    if (systick)
+    {
+      systick = 0;
+    }
   }
   /* USER CODE END 3 */
 }
