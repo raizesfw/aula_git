@@ -113,6 +113,7 @@ int main(void)
       systick = 0;
       // Alteração 1 feita pelo dev-1
       // Alteração 2 feita pelo dev-1
+      // Alteração feita pelo dev-2
     }
   }
   /* USER CODE END 3 */
