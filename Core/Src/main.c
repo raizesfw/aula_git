@@ -111,6 +111,8 @@ int main(void)
     if (systick)
     {
       systick = 0;
+      // Alteração 1 feita pelo dev-1
+      // Alteração 2 feita pelo dev-1
     }
   }
   /* USER CODE END 3 */
